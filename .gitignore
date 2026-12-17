@@ -1,0 +1,11 @@
+# build outputs
+build/
+build_deps/
+*.o
+*.a.tmp
+*.swp
+.DS_Store
+
+# local editor/IDE files
+.vscode/
+.idea/

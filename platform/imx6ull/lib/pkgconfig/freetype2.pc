@@ -1,0 +1,14 @@
+prefix=/home/book/nfs_rootfs/SmartScreen/app_sdk/platform/imx6ull
+exec_prefix=/home/book/nfs_rootfs/SmartScreen/app_sdk/platform/imx6ull
+libdir=/home/book/nfs_rootfs/SmartScreen/app_sdk/platform/imx6ull/lib
+includedir=/home/book/nfs_rootfs/SmartScreen/app_sdk/platform/imx6ull/include
+
+Name: FreeType 2
+URL: https://freetype.org
+Description: A free, high-quality, and portable font engine.
+Version: 26.1.20
+Requires: zlib
+Requires.private: 
+Libs: -L/home/book/nfs_rootfs/SmartScreen/app_sdk/platform/imx6ull/lib -lfreetype 
+Libs.private: 
+Cflags: -I${includedir}/freetype2
