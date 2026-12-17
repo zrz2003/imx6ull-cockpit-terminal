@@ -2,7 +2,7 @@
 
 车载座舱中控终端原型：**i.MX6ULL + LVGL 8.3**，接入小智（Xiaozhi）语音，通过 MCP 工具控制车灯。
 
-> 个人学习项目。代码以"能跑通、能讲清"为目标，包含平台适配、语音链路和车控等实现，不是量产代码。
+> 个人学习项目。代码以"能跑通、能讲清"为目标，包含平台适配、语音链路和硬件控制等实现。
 
 ## 功能
 
@@ -89,9 +89,8 @@ scp build/app/demo4     root@<板子IP>:/usr/bin/
 | `XZ_MCP=0` | 关闭 MCP 能力声明（默认开启） |
 | `SOUND_DEVICE` | ALSA 设备（默认 `default`） |
 | `SOUND_VAD` | 固定 VAD 门限（不设则自适应） |
-| `LED_ACTIVE_LOW` | 车灯电平极性（默认低电平点亮） |
+| `LED_ACTIVE_LOW` | 默认低电平点亮 |
 
 ## 说明
 
-- 本仓库是学习项目，旧版 UI（含 BLE Mesh 氛围灯实验代码）和 `build_deps/` 未纳入；语音 MCP 当前注册的是车灯工具 `set_light`。
 - 第三方组件遵循各自许可：LVGL（MIT）、libcurl、mbedTLS、FreeType、Opus、ALSA、cJSON、SDL2。
